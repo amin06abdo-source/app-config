@@ -1,5 +1,5 @@
 {
-  "portalLive": true,
+  "portalLive": false,
   "waitSec": 4,
   "modalLock": true,
   "instantJump": false,
