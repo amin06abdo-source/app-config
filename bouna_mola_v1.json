@@ -1,0 +1,23 @@
+{
+  "portalLive": false,
+  "waitSec": 4,
+  "modalLock": true,
+  "instantJump": false,
+  "spotlightItems": [
+    {
+      "label": "Featured Sandbox 1",
+      "posterUri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeCode": "B0GZ17RG8X"
+    },
+    {
+      "label": "Featured Sandbox 2",
+      "posterUri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeCode": "B0GZ17RG8X"
+    },
+    {
+      "label": "Featured Sandbox 3",
+      "posterUri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeCode": "B0GZ17RG8X"
+    }
+  ]
+}
