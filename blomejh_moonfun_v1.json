@@ -1,0 +1,23 @@
+{
+  "beaconEnabled": false,
+  "warmupSeconds": 4,
+  "lockDialogView": true,
+  "directStoreLaunch": false,
+  "reefShowcaseList": [
+    {
+      "headlineText": "Featured Ocean Adventure 1",
+      "artworkUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsinId": "B0GZ17RG8X"
+    },
+    {
+      "headlineText": "Featured Ocean Adventure 2",
+      "artworkUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsinId": "B0GZ17RG8X"
+    },
+    {
+      "headlineText": "Featured Ocean Adventure 3",
+      "artworkUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsinId": "B0GZ17RG8X"
+    }
+  ]
+}
