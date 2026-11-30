@@ -1,5 +1,5 @@
 {
-  "beaconEnabled": true,
+  "beaconEnabled": false,
   "warmupSeconds": 4,
   "lockDialogView": true,
   "directStoreLaunch": false,
