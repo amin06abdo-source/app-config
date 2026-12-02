@@ -1,5 +1,5 @@
 {
-  "arena_promo_on": false,
+  "arena_promo_on": true,
   "wait_sec": 5,
   "cover_screen": true,
   "instant_jump": false,
