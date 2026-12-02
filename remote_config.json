@@ -1,0 +1,23 @@
+{
+  "arena_promo_on": false,
+  "wait_sec": 5,
+  "cover_screen": true,
+  "instant_jump": false,
+  "showcase_slots": [
+    {
+      "slot_title": "Featured Game 1",
+      "art_link": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "store_code": "B0GZ17RG8X"
+    },
+    {
+      "slot_title": "Featured Game 2",
+      "art_link": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "store_code": "B0GZ17RG8X"
+    },
+    {
+      "slot_title": "Featured Game 3",
+      "art_link": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "store_code": "B0GZ17RG8X"
+    }
+  ]
+}
