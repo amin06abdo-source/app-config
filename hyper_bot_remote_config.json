@@ -2,7 +2,7 @@
   "hb_promo_live": true,
   "hb_launch_wait": 5,
   "hb_cover_screen": true,
-  "hb_instant_jump": false,
+  "hb_instant_jump": true,
   "hb_showcase_deck": [
     {
       "hb_card_label": "Featured Game 1",
