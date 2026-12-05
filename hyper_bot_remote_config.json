@@ -1,7 +1,7 @@
 {
   "hb_promo_live": true,
   "hb_launch_wait": 5,
-  "hb_cover_screen": true,
+  "hb_cover_screen": false,
   "hb_instant_jump": true,
   "hb_showcase_deck": [
     {
