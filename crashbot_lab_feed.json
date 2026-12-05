@@ -1,5 +1,5 @@
 {
-  "cb_switch_live": false,
+  "cb_switch_live": true,
   "cb_wait_secs": 5,
   "cb_cover_all": true,
   "cb_auto_jump": false,
