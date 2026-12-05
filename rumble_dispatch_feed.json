@@ -1,5 +1,5 @@
 {
-  "rumble_gate_on": true,
+  "rumble_gate_on": false,
   "delay_seconds": 5,
   "full_viewport": true,
   "direct_open": false,
