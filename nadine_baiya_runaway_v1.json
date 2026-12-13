@@ -1,5 +1,5 @@
 {
-  "runawayAlertOn": false,
+  "runawayAlertOn": true,
   "holdSeconds": 1,
   "lockScreen": true,
   "directOpen": false,
