@@ -1,0 +1,23 @@
+{
+  "runawayAlertOn": false,
+  "holdSeconds": 1,
+  "lockScreen": true,
+  "directOpen": false,
+  "featuredDrops": [
+    {
+      "headline": "NEW STEALTH ESCAPE 1",
+      "bannerLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsin": "B0GZ17RG8X"
+    },
+    {
+      "headline": "NEW STEALTH ESCAPE 2",
+      "bannerLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsin": "B0GZ17RG8X"
+    },
+    {
+      "headline": "NEW STEALTH ESCAPE 3",
+      "bannerLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "amazonAsin": "B0GZ17RG8X"
+    }
+  ]
+}
