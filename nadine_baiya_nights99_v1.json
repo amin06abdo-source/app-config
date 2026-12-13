@@ -1,5 +1,5 @@
 {
-  "campfirePromoLive": true,
+  "campfirePromoLive": false,
   "countdownSec": 1,
   "keepModalPinned": true,
   "instantLaunch": false,
