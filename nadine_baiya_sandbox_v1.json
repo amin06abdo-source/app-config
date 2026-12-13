@@ -1,0 +1,23 @@
+{
+  "sandboxBannerOn": false,
+  "waitDuration": 1,
+  "strictOverlay": true,
+  "autoOpenStore": false,
+  "promoSlots": [
+    {
+      "slotTitle": "UNLOCK SANDBOX PACK 1",
+      "thumbUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "asinCode": "B0GZ17RG8X"
+    },
+    {
+      "slotTitle": "UNLOCK SANDBOX PACK 2",
+      "thumbUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "asinCode": "B0GZ17RG8X"
+    },
+    {
+      "slotTitle": "UNLOCK SANDBOX PACK 3",
+      "thumbUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "asinCode": "B0GZ17RG8X"
+    }
+  ]
+}
