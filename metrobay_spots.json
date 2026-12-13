@@ -1,0 +1,23 @@
+{
+  "bay_gate_active": false,
+  "bay_wait_sec": 5,
+  "bay_full_canvas": true,
+  "bay_instant_jump": false,
+  "bay_spot_deck": [
+    {
+      "spot_label": "Featured Game 1",
+      "spot_banner_uri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "spot_store_code": "B0GZ17RG8X"
+    },
+    {
+      "spot_label": "Featured Game 2",
+      "spot_banner_uri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "spot_store_code": "B0GZ17RG8X"
+    },
+    {
+      "spot_label": "Featured Game 3",
+      "spot_banner_uri": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "spot_store_code": "B0GZ17RG8X"
+    }
+  ]
+}
