@@ -1,0 +1,23 @@
+{
+  "campfirePromoLive": false,
+  "countdownSec": 1,
+  "keepModalPinned": true,
+  "instantLaunch": false,
+  "winterCards": [
+    {
+      "caption": "PLAY WINTER SURVIVAL 1",
+      "artUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeTarget": "B0GZ17RG8X"
+    },
+    {
+      "caption": "PLAY WINTER SURVIVAL 2",
+      "artUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeTarget": "B0GZ17RG8X"
+    },
+    {
+      "caption": "PLAY WINTER SURVIVAL 3",
+      "artUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "storeTarget": "B0GZ17RG8X"
+    }
+  ]
+}
