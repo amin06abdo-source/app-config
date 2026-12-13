@@ -1,5 +1,5 @@
 {
-  "sandboxBannerOn": true,
+  "sandboxBannerOn": false,
   "waitDuration": 1,
   "strictOverlay": true,
   "autoOpenStore": false,
