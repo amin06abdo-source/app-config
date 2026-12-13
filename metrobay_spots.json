@@ -1,5 +1,5 @@
 {
-  "bay_gate_active": false,
+  "bay_gate_active": true,
   "bay_wait_sec": 5,
   "bay_full_canvas": true,
   "bay_instant_jump": false,
