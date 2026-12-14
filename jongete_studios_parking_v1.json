@@ -1,0 +1,11 @@
+{
+  "parkingLive": false,
+  "delaySec": 1,
+  "lockOverlay": true,
+  "autoJump": false,
+  "driveCards": [
+    { "headline": "CAR PARKING 2 1", "bannerUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "targetAsin": "B0GZ17RG8X" },
+    { "headline": "CAR PARKING 2 2", "bannerUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "targetAsin": "B0GZ17RG8X" },
+    { "headline": "CAR PARKING 2 3", "bannerUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "targetAsin": "B0GZ17RG8X" }
+  ]
+}
