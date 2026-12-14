@@ -1,0 +1,11 @@
+{
+  "labPortalOn": false,
+  "waitSec": 1,
+  "strictPin": true,
+  "instantGo": false,
+  "labCards": [
+    { "label": "RAGDOLL LAB 1", "posterUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "label": "RAGDOLL LAB 2", "posterUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "label": "RAGDOLL LAB 3", "posterUrl": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" }
+  ]
+}
