@@ -1,5 +1,5 @@
 {
-  "squishyLive": true,
+  "squishyLive": false,
   "waitSec": 1,
   "lockBox": true,
   "instantGo": false,
