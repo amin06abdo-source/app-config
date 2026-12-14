@@ -1,0 +1,11 @@
+{
+  "squishyLive": false,
+  "waitSec": 1,
+  "lockBox": true,
+  "instantGo": false,
+  "toyCards": [
+    { "title": "KAWAII SQUISHY 1", "artLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "title": "KAWAII SQUISHY 2", "artLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "title": "KAWAII SQUISHY 3", "artLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" }
+  ]
+}
