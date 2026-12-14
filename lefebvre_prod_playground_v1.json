@@ -1,5 +1,5 @@
 {
-  "labPortalOn": true,
+  "labPortalOn": false,
   "waitSec": 1,
   "strictPin": true,
   "instantGo": false,
