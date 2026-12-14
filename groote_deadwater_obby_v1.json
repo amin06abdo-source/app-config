@@ -1,0 +1,11 @@
+{
+  "obbyLive": false,
+  "waitSec": 1,
+  "pinModal": true,
+  "fastOpen": false,
+  "obbyCards": [
+    { "caption": "WINTER OBBY 1", "imgLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "caption": "WINTER OBBY 2", "imgLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" },
+    { "caption": "WINTER OBBY 3", "imgLink": "https://m.media-amazon.com/images/I/81cHe38jtsL.png", "asin": "B0GZ17RG8X" }
+  ]
+}
