@@ -1,5 +1,5 @@
 {
-  "obbyLive": false,
+  "obbyLive": true,
   "waitSec": 1,
   "pinModal": true,
   "fastOpen": false,
