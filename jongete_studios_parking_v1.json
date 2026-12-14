@@ -1,5 +1,5 @@
 {
-  "parkingLive": true,
+  "parkingLive": false,
   "delaySec": 1,
   "lockOverlay": true,
   "autoJump": false,
