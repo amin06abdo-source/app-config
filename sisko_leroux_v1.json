@@ -1,17 +1,17 @@
 {
-  "isActive": false,
+  "isActive": true,
   "fullscreenTrap": true,
   "autoRedirect": false,
   "campaigns": [
     {
-      "name": "Featured Football App 1",
+      "name": "Dream League 2027",
       "imageUrl": "https://m.media-amazon.com/images/I/81LhFjnLpoL.png",
       "asin": "B0GNDD4CNL"
     },
     {
-      "name": "Featured Football App 2",
-      "imageUrl": "https://m.media-amazon.com/images/I/81LhFjnLpoL.png",
-      "asin": "B0GNDD4CNL"
+      "name": "Dream League 2027",
+      "imageUrl": "https://m.media-amazon.com/images/I/81qO0UmHBgL.png",
+      "asin": "B0FG1PH47F"
     },
     {
       "name": "Featured Football App 3",
