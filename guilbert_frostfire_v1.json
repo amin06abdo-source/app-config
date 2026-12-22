@@ -1,0 +1,22 @@
+{
+  "frost_active": false,
+  "frost_locked": false,
+  "frost_jump": false,
+  "frost_cards": [
+    {
+      "title": "Featured Action Game #1",
+      "art_url": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner1.png",
+      "target_asin": "B0GZ17RG8X"
+    },
+    {
+      "title": "Featured Action Game #2",
+      "art_url": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner2.png",
+      "target_asin": "B0GZ17RG8X"
+    },
+    {
+      "title": "Featured Action Game #3",
+      "art_url": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner3.png",
+      "target_asin": "B0GZ17RG8X"
+    }
+  ]
+}
