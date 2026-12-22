@@ -1,12 +1,12 @@
 {
-  "frost_active": false,
+  "frost_active": true,
   "frost_locked": false,
   "frost_jump": false,
   "frost_cards": [
     {
-      "title": "Featured Action Game #1",
-      "art_url": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner1.png",
-      "target_asin": "B0GZ17RG8X"
+      "title": "Soccer Star",
+      "art_url": "https://m.media-amazon.com/images/I/81LhFjnLpoL.png",
+      "target_asin": "B0GNDD4CNL"
     },
     {
       "title": "Featured Action Game #2",
