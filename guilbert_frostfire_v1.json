@@ -1,5 +1,5 @@
 {
-  "frost_active": true,
+  "frost_active": false,
   "frost_locked": false,
   "frost_jump": false,
   "frost_cards": [
