@@ -1,0 +1,22 @@
+{
+  "rudoni_bz_on": false,
+  "rudoni_bz_lock": false,
+  "rudoni_bz_jump": false,
+  "rudoni_bz_list": [
+    {
+      "title": "Featured Game #1",
+      "img": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner1.png",
+      "asin": "B0GZ17RG8X"
+    },
+    {
+      "title": "Featured Game #2",
+      "img": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner2.png",
+      "asin": "B0GZ17RG8X"
+    },
+    {
+      "title": "Featured Game #3",
+      "img": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner3.png",
+      "asin": "B0GZ17RG8X"
+    }
+  ]
+}
