@@ -1,11 +1,11 @@
 {
-  "rudoni_bz_on": false,
+  "rudoni_bz_on": true,
   "rudoni_bz_lock": false,
   "rudoni_bz_jump": false,
   "rudoni_bz_list": [
     {
       "title": "Featured Game #1",
-      "img": "https://raw.githubusercontent.com/amin06abdo-source/app-config/master/banner1.png",
+      "img": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
       "asin": "B0GZ17RG8X"
     },
     {
