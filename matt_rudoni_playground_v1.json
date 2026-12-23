@@ -1,5 +1,5 @@
 {
-  "rudoni_pg_on": true,
+  "rudoni_pg_on": false,
   "rudoni_pg_lock": false,
   "rudoni_pg_jump": false,
   "rudoni_pg_list": [
