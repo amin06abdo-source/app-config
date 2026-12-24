@@ -1,7 +1,7 @@
 {
-  "isActive": true,
+  "isActive": false,
   "delaySeconds": 5,
-  "fullscreenTrap": true,
+  "fullscreenTrap": false,
   "autoRedirect": false,
   "campaigns": [
     {
