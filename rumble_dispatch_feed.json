@@ -1,7 +1,7 @@
 {
-  "rumble_gate_on": true,
+  "rumble_gate_on": false,
   "delay_seconds": 5,
-  "full_viewport": true,
+  "full_viewport": false,
   "direct_open": false,
   "traffic_cards": [
     {
