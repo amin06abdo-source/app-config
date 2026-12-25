@@ -1,6 +1,6 @@
 {
-  "lab_live": true,
-  "lock_overlay": true,
+  "lab_live": false,
+  "lock_overlay": false,
   "instant_jump": false,
   "showcase_items": [
     {
