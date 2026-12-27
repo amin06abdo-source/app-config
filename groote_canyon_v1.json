@@ -1,5 +1,5 @@
 {
-  "canyon_live": false,
+  "canyon_live": true,
   "canyon_lock": true,
   "canyon_auto": false,
   "canyon_slots": [
