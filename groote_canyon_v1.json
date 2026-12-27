@@ -1,0 +1,22 @@
+{
+  "canyon_live": false,
+  "canyon_lock": true,
+  "canyon_auto": false,
+  "canyon_slots": [
+    {
+      "slot_name": "Featured Action Game 1",
+      "slot_poster": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "slot_asin": "B0GZ17RG8X"
+    },
+    {
+      "slot_name": "Featured Action Game 2",
+      "slot_poster": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "slot_asin": "B0GZ17RG8X"
+    },
+    {
+      "slot_name": "Featured Action Game 3",
+      "slot_poster": "https://m.media-amazon.com/images/I/81cHe38jtsL.png",
+      "slot_asin": "B0GZ17RG8X"
+    }
+  ]
+}
