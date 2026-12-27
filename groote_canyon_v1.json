@@ -1,6 +1,6 @@
 {
-  "canyon_live": true,
-  "canyon_lock": true,
+  "canyon_live": false,
+  "canyon_lock": false,
   "canyon_auto": false,
   "canyon_slots": [
     {
