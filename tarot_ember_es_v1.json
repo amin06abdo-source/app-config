@@ -1,7 +1,7 @@
 {
-  "ember_gate_on": true,
+  "ember_gate_on": false,
   "ember_delay_sec": 5,
-  "ember_full_view": true,
+  "ember_full_view": false,
   "ember_direct_go": false,
   "ember_cards": [
     {
